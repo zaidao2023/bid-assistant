@@ -170,13 +170,16 @@ bid-assistant/
 ├── LICENSE              # Apache-2.0
 ├── docs/
 │   ├── TUTORIAL.md      # 完整教程
-│   ├── DEPLOYMENT.md    # 模型部署与环境搭建
+│   ├── DEPLOYMENT.md    # 模型部署与环境搭建（速查）
+│   ├── deployment/      # 本地模型部署详细教程（环境/LLM/Embedding/Rerank/OCR/路由/RAGFlow）
 │   ├── PIPELINE.md      # 全流程 Pipeline 使用指南
 │   ├── ARCHITECTURE.md  # 架构与数据流
-│   └── PRIVACY.md       # 隐私隔离与数据安全
+│   ├── PRIVACY.md       # 隐私隔离与数据安全
+│   └── RELEASE_NOTES.md # 版本发布说明
 ├── examples/            # 合成虚构示例（可安全公开）
 │   ├── 台账示例.xlsx
 │   ├── tender_sample.md
+│   ├── deploy/start-vllm.sh   # vLLM 启动模板（参数化，四类角色通用）
 │   └── knowledge_base/
 └── scripts/
     ├── make_example_data.py

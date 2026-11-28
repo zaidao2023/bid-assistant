@@ -13,7 +13,7 @@
 本教程从零开始，带你完成：本地模型准备 → 知识库建立 → 资质台账标准化 → 招标文件解析与核查 → 标书生成与自检导出。
 
 > 📐 想一键跑完整条流程？见 [PIPELINE.md](PIPELINE.md)；
-> 🛠 模型与知识库怎么部署？见 [DEPLOYMENT.md](DEPLOYMENT.md)。
+> 🛠 模型与知识库怎么部署？见 [DEPLOYMENT.md](DEPLOYMENT.md)（含 [deployment/](deployment/README.md) 详细分步教程）。
 
 ---
 

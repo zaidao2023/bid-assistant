@@ -3,6 +3,11 @@
 > 本项目是**学习项目**，部署脚本与步骤仍在持续优化。本文给出经过验证的思路与可直接套用的模板，
 > 具体参数请按你的硬件与模型版本调整。
 
+> 📚 **更详细的分步教程见 [`docs/deployment/`](deployment/README.md)**：
+> 环境准备、LLM / Embedding / Rerank / OCR 部署、多模型路由与资源调度、RAGFlow 知识库部署，
+> 并附参数化启动模板 [`examples/deploy/start-vllm.sh`](../examples/deploy/start-vllm.sh)。
+> 本文件是其速查版。
+
 投标助手要求**全部模型本地部署**。本文覆盖四类模型角色的部署、聚合路由、知识库搭建与自检。
 
 ---
