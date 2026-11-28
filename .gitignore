@@ -1,0 +1,46 @@
+# ===== 环境变量（真实值不要提交到仓库）=====
+.env
+*.env
+!.env.example
+config.local.json
+config.local.yaml
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 企业私有数据（严禁入库）=====
+# 真实资质台账与内部资料（!examples/** 保证虚构示例仍被纳入）
+*台账*.xlsx
+*台账*.csv
+*台账*.json
+!examples/**
+/RAG/
+/knowledge_base/
+/data/
+/secrets/
+/credentials*
+
+# ===== 运行产物 =====
+输出/
+output/
+out/
+examples/output/
+*.log
+*.tmp
+
+# ===== 系统与编辑器 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

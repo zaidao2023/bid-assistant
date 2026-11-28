@@ -1,0 +1,34 @@
+{
+  "_comment": "Pipeline 配置示例。请把路径改为你自己的真实位置；真实数据不要放在仓库内。",
+
+  "project_name": "示例投标项目",
+  "workdir": "/data/company/output/示例项目",
+
+  "tender_file": "/data/company/tenders/某招标文件.pdf",
+  "ledger_xlsx": "/data/company/ledger.xlsx",
+  "sheet_map": null,
+  "evidence_dir": "/data/company/knowledge_base",
+
+  "_dataset_ids": "留空 = 使用知识库全部数据集；也可填 [\"id1\",\"id2\"] 只检索指定数据集",
+  "dataset_ids": [],
+
+  "stages": ["preflight", "ledger", "kb_check", "analyze", "generate", "report"],
+
+  "options": {
+    "no_llm": false,
+    "no_ocr": false,
+    "no_ragflow": false,
+    "force_generate": true,
+    "no_retrieval": false,
+    "dpi": 200,
+    "threshold": 0.35,
+
+    "_retry_comment": "三层重试：preflight_retries(服务探测) / stage_retries(阶段整体) / retries(子步骤)。一律有限次+指数退避。",
+    "preflight_retries": 3,
+    "stage_retries": 1,
+    "retries": 2,
+    "retry_backoff": 2.0,
+    "retry_max_wait": 60.0,
+    "stage_time_budget": 900.0
+  }
+}
